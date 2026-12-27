@@ -1,0 +1,15 @@
+# 鼓点谱 v2
+# 每行一个鼓点：间隔毫秒 轨道名。间隔 = 距上一个鼓点的时间，第一行距开始。
+# 轨道：drum=鼓 cymbal=镲 gong=锣 snare=小鼓。同时敲的两个鼓点，第二个间隔写 0。
+title: 示例（BPM 100）
+bpm: 100
+0 drum
+600 snare
+600 drum
+600 snare
+600 drum
+0 cymbal
+600 snare
+600 drum
+600 snare
+600 gong
